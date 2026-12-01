@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://sgatwitchtv.github.io/elfiki/sitemap.xml
